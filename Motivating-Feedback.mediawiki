@@ -1,6 +1,4 @@
-I get a lot of thank you emails and I wanted to share them with the other developers.
-
-This is just the "thanks" portion of the email and no names are given.
+I get a lot of thank you emails and I wanted to share them with the other developers. This is just the "thanks" portion of the email and no names are given.
 
 <blockquote>
 thanks for the awesome XKCD Time website, it's really useful since I tend to miss the nightly frames ;-)
