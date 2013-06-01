@@ -1,0 +1,12 @@
+Instead of a branch for what's on the website I read up on tags. They're simple and useful. I'll keep some simplistic version number that loosely corresponds to features. For example, version 2 is the new database version of the site, and 2.1 corresponds to the ability to vote.
+
+I'm thinking 2.2 will be about debated frame features. On that note I decided to play with milestones to see what they're all about. The milestones are just ideas of where I think I want to go with features, but please continue to suggest and implement features you like too.
+
+This was a decent read, over kill for our needs but a nice model of how to do things.
+http://nvie.com/posts/a-successful-git-branching-model/
+
+
+<hr>
+lucaswerkmeister commented
+
+Just something about the --no-ff flag: The author say that he would like this to be default behavior of merge. You don't want to do this. This is exactly how I ended up with unnecessary merge commits in my first pull request here (#69). It's a good notion for merging local branches, but undesirable for merging remote branches.
