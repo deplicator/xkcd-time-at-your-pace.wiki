@@ -1,1 +1,0 @@
-Welcome to the xkcdTime_atyourownpace wiki!
