@@ -17,8 +17,7 @@ Windows
   * the write and read user to "root" and
   * the write and read user password to ""
   * and if you want, you can also insert your bit.ly API credentials frome [here](https://bitly.com/a/your_api_key)
-
-Known problems: If I (lucaswerkmeister) do this, I get the site, but I don't get the frames. deplicator and MaPePeR, I'm sure you have figured it out: What am I missing?
+11. While your website is now completely functional, the actual frames are still missing; see [[HowTo: Get the images]] to fix this.
 
 Linux
 -----
@@ -42,3 +41,4 @@ This assumes that you already have cloned your fork locally and your terminal is
    * "your write user" and "your read user" is "root"
    * "your write user password" and "your read user password" is the password that you set in the first call (installing software)
    * Not required: "bitly Username" and "bitly API Key" are your bitly API credentials which you can get [here](https://bitly.com/a/your_api_key).
+5. While your website is now completely functional, the actual frames are still missing; see [[HowTo: Get the images]] to fix this.
