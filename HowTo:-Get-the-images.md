@@ -1,4 +1,4 @@
-**With Python:**
+###With Python:
 
 1. Download the [data.txt](http://geekwagon.net/projects/xkcd1190/data/data.txt).
 1. Install Python 3
@@ -20,3 +20,23 @@ with open("data.txt") as data:
             i += 1
 ```
 it will store the images in a `images` folder, so create this one before starting it.
+
+###Bourne Shell (Linux)
+[Gist](https://gist.github.com/lucaswerkmeister/5694516), [raw](https://gist.github.com/lucaswerkmeister/5694516/raw/5bedb4c72bad63c483f3ac6c7731bcb9e1caaa94/getImages.sh)
+```sh
+#!/bin/sh
+mkdir images 2> /dev/null # create the images folder, but don't show an error message if it doesn't exist
+set i=1 # counter
+set filename= # file name, not used yet
+curl --silent geekwagon.net/projects/xkcd1190/data/data.txt | \
+	while read line; do # for each line in data.txt, do the following:
+		line=`echo $line | tr -d ' '`; # remove all spaces
+		if [ "$line" != "" ]; then # check that line is not empty
+			filename="data/frames/$i.png";
+			if [ ! -f $filename ]; then # check that image does not exist
+				curl --silent $line -o $filename; # write image
+			fi
+			i=`expr $i + 1` # increment counter
+		fi
+	done;
+```
