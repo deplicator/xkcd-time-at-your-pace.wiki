@@ -22,10 +22,10 @@ with open("data.txt") as data:
 it will store the images in a `images` folder, so create this one before starting it.
 
 ###Bourne Shell (Linux)
-[Gist](https://gist.github.com/lucaswerkmeister/5694516), [raw](https://gist.github.com/lucaswerkmeister/5694516/raw/5bedb4c72bad63c483f3ac6c7731bcb9e1caaa94/getImages.sh)
+[Gist](https://gist.github.com/lucaswerkmeister/5694516), [raw](https://gist.github.com/lucaswerkmeister/5694516/raw/a6191153c2e2c573762cc23b84c398935844f6d0/getImages.sh)
 ```sh
 #!/bin/sh
-mkdir images 2> /dev/null # create the images folder, but don't show an error message if it doesn't exist
+mkdir images 2> /dev/null # create the images folder, but don't show an error message if it already exists
 set i=1 # counter
 set filename= # file name, not used yet
 curl --silent geekwagon.net/projects/xkcd1190/data/data.txt | \
