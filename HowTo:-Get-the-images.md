@@ -22,16 +22,17 @@ with open("data.txt") as data:
 it will store the images in a `images` folder, so create this one before starting it.
 
 ###Bourne Shell (Linux)
-[Gist](https://gist.github.com/lucaswerkmeister/5694516), [raw](https://gist.github.com/lucaswerkmeister/5694516/raw/6d3f854350b28b7a83932a10ca2f9b5cfb414d44/getImages.sh)
+[Gist](https://gist.github.com/lucaswerkmeister/5694516), [raw](https://gist.github.com/lucaswerkmeister/5694516/raw/2c00ba5715368fcc126396750d9e2d7316a642f5/getImages.sh)
 ```sh
 #!/bin/sh
 mkdir data/frames 2> /dev/null # create the images folder, but don't show an error message if it already exists
-set i=1 # counter
-set filename= # file name, not used yet
+set i=1; # counter
+set filename=; # file name, not used yet
+i=1; # actually initialize counter
 curl --silent geekwagon.net/projects/xkcd1190/data/data.txt | \
 	while read line; do # for each line in data.txt, do the following:
 		line=`echo $line | tr -d ' '`; # remove all spaces
-		if [ "$line" != "" ]; then # check that line is not empty
+		if [ ! "$line" = "" ]; then # check that line is not empty
 			filename="data/frames/$i.png";
 			if [ ! -f $filename ]; then # check that image does not exist
 				curl --silent $line -o $filename; # write image
@@ -40,3 +41,4 @@ curl --silent geekwagon.net/projects/xkcd1190/data/data.txt | \
 		fi
 	done;
 ```
+Known issues: [frame 1](http://geekwagon.net/projects/xkcd1190/images/1.png) from geekwagon.net 404's. An error in data.txt :(
