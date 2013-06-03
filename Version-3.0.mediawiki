@@ -1,0 +1,14 @@
+===Interface Updates===
+In no particular order
+
+* handle debated frames like special frames
+** easy for users to see which frames are debated
+* better legends
+** a legend for frame difference
+** SVG legends?
+* simple user preferences based on cookies
+** simplified interface option (can fit on a small screen (768 height) without scroll bars)
+** which panels stay open
+** start frame preference
+* responsive display
+** If a screen is wide enough, try moving the panels to one side (not like the comic gets any bigger)
