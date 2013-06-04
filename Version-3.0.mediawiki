@@ -1,5 +1,10 @@
 Please help me come up with criteria for 3.0
+===Setup stuff===
+A script to setup a local database and frame folder with current info from us or mscha.org would be neat.
 
+===Back end stuff===
+Better update script
+(currently working on a version that uses a class)
 
 ===Interface Updates===
 In no particular order
