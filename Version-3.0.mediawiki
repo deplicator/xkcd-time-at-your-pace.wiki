@@ -1,6 +1,6 @@
 Please help me come up with criteria for 3.0
 ===Setup stuff===
-A script to setup a local database and frame folder with current info from us or mscha.org would be neat.
+A script to setup a local database and frame folder with current info from us or mscha.org would be neat. An all out setup page would be even better.
 
 ===Back end stuff===
 Better update script
