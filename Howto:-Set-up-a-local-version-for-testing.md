@@ -26,7 +26,7 @@ Note: I (lucaswerkmeister) did manage to get a Linux version up and running, but
 This assumes that you already have cloned your fork locally and your terminal is in the local repository (i. e., the current directory is `.../xkcdTime_atyourownpace`).
 
 1. Install software:  
-   `sudo apt-get install apache2 mysql-server` installs Apache and MySQL (if you're not on a Debian-based / apt-using distribution, you'll have to use a different command here)
+   `sudo apt-get install apache2 mysql-server libapache2-mod-php5` installs Apache and MySQL (if you're not on a Debian-based / apt-using distribution, you'll have to use a different command here)
 2. Start your server:  
    `sudo mv /var/www /var/www_old &> /dev/null` moves whatever you previously had on localhost to `/var/www_old`  
    `sudo ln -s ~/git/xkcdTime_atyourownpace /var/www` creates `/var/www` as a symbolic link to your repository (if your repository is elsewhere, you'll have to adapt the first argument. `.` doesn't work!)
