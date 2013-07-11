@@ -21,12 +21,11 @@ Windows
 
 Linux
 -----
-Note: I (lucaswerkmeister) did manage to get a Linux version up and running, but I only wrote this down afterwards, and when I try to replicate it with these steps, it doesn't work - something must be missing. It should however get you on your way.
 
 This assumes that you already have cloned your fork locally and your terminal is in the local repository (i. e., the current directory is `.../xkcdTime_atyourownpace`).
 
 1. Install software:  
-   `sudo apt-get install apache2 mysql-server libapache2-mod-php5` installs Apache and MySQL (if you're not on a Debian-based / apt-using distribution, you'll have to use a different command here)
+   `sudo apt-get install apache2 mysql-server libapache2-mod-php5 php5-mysql` installs Apache and MySQL (if you're not on a Debian-based / apt-using distribution, you'll have to use a different command here)
 2. Start your server:  
    `sudo mv /var/www /var/www_old &> /dev/null` moves whatever you previously had on localhost to `/var/www_old`  
    `sudo ln -s ~/git/xkcdTime_atyourownpace /var/www` creates `/var/www` as a symbolic link to your repository (if your repository is elsewhere, you'll have to adapt the first argument. `.` doesn't work!)
@@ -42,3 +41,4 @@ This assumes that you already have cloned your fork locally and your terminal is
    * "your write user password" and "your read user password" is the password that you set in the first call (installing software)
    * Not required: "bitly Username" and "bitly API Key" are your bitly API credentials which you can get [here](https://bitly.com/a/your_api_key).
 5. While your website is now completely functional, the actual frames are still missing; see [[HowTo: Get the images]] to fix this.
+6. (optional) Depending on your system, you might have to manually give your apache server (usually user `www-data`) read/write permissions to your git system; just meddle around with `chown`, `chmod` and `adduser` a bit :)
