@@ -40,5 +40,11 @@ This assumes that you already have cloned your fork locally and your terminal is
    * "your write user" and "your read user" is "root"
    * "your write user password" and "your read user password" is the password that you set in the first call (installing software)
    * Not required: "bitly Username" and "bitly API Key" are your bitly API credentials which you can get [here](https://bitly.com/a/your_api_key).
-5. While your website is now completely functional, the actual frames are still missing; see [[HowTo: Get the images]] to fix this.
-6. (optional) Depending on your system, you might have to manually give your apache server (usually user `www-data`) read/write permissions to your git system; just meddle around with `chown`, `chmod` and `adduser` a bit :)
+5. (optional) Depending on your system, you might have to manually give your apache server (usually user `www-data`) read/write permissions to your git system. For example, on a fresh Linux Mint, the following works:
+```bash
+sudo adduser www-data www-data # add user www-data (apache) to group www-data (by default, this group exists but is empty)
+sudo adduser $USER www-data # add yourself to this group, so you can still edit everything
+sudo chown :www-data -R . # change the owning group of the entire repository to www-data
+sudo chmod g+rw -R . # allow the owning group to read and write to the entire repository
+```
+6. While your website is now completely functional, the actual frames are still missing; see [[HowTo: Get the images]] to fix this.
