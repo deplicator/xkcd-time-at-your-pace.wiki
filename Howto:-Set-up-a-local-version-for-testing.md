@@ -3,7 +3,8 @@ This is how to get a local version of this website up and running for developmen
 Windows
 -------
 1. Download and install [XAMPP](http://www.apachefriends.org/en/xampp-windows.html) and open the XAMPP control center
-2. Start Apache and MySQL (you might need to kill Skype for this, as Apache and Skype seem to use the same port)
+2. Start Apache and MySQL
+   * You Skype might use Apache's port; you can disable this in its Preferences / Advanced / Connection / Uncheck "Use ports 80 and 443 as altermative for incoming connections".
 3. Open [localhost/phpmyadmin](http://localhost/phpmyadmin)
 4. Go into the "Databases" tab and create a new database called "xkcd1190ayop"
 5. Go into the "xkcd1190ayop" database (sidebar)
