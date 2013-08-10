@@ -34,7 +34,7 @@ This assumes that you already have cloned your fork locally and your terminal is
    `mysql -u root -p -h localhost` will ask you for a password; this is the one you set above. After this, the MySQL prompt will appear.  
    `create database xkcd1190ayop;` creates the database; don't forget the semicolon!  
    `exit;` exits from the MySQL prompt  
-   `mysql -u root -p -h localhost xkcd1190ayop < data/xkcd1190ayop_2013-05-25.sql` imports the database (your file name may differ, just type `data/x[tab]`)
+   `mysql -u root -p -h localhost xkcd1190ayop < data/xkcd1190ayop_2013-07-28.sql` imports the database (your file name may differ, just type `data/x[tab]`)
 4. Set up your configuration:  
    `cp config-example.php config.php`  
    Edit your config.php (for example: `gedit config.php` or `nano config.php` or `emacs config.php` or `vim config.php`) and replace the following:
