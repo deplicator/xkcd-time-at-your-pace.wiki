@@ -13,7 +13,7 @@ Windows
 8. In the Apache row click the "Config" button and then the first entry (should be "Apache (httpd.conf)")
 9. Change the following to your repository (".../xkcdTime_atyourownpace"):
   * DocumentRoot (by default on line 191)
-  * <Directory ... > (by default on line 221)
+  * &lt;Directory ... &gt; (by default on line 221)
 10. Finally, in your repository, copy config-example.php to config.php and edit it, changing
   * the write and read user to "root" and
   * the write and read user password to ""
